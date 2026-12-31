@@ -1,0 +1,317 @@
+{
+  "seed": 42,
+  "model": "intfloat/multilingual-e5-small",
+  "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "labels": [
+    "Certificate",
+    "Invoice",
+    "Legal Document",
+    "Other",
+    "Report",
+    "Research Paper",
+    "Resume"
+  ],
+  "train": [
+    "Research0",
+    "Research2",
+    "Research3",
+    "Research4",
+    "Research6",
+    "Research7",
+    "Research9",
+    "Certificate0",
+    "Certificate1",
+    "Certificate2",
+    "Legal0",
+    "Legal3",
+    "Legal4",
+    "Legal5",
+    "Legal7",
+    "Legal9",
+    "Resume3",
+    "Resume4",
+    "Resume5",
+    "Resume6",
+    "Resume7",
+    "Other1",
+    "Other3",
+    "Other4",
+    "Other5",
+    "Other7",
+    "Other9",
+    "Invoice10",
+    "Invoice2d",
+    "Invoice4d",
+    "Report0c",
+    "Report2c",
+    "Report4c",
+    "Report8c",
+    "Report1d"
+  ],
+  "test": [
+    "Research5",
+    "Research8",
+    "Research11",
+    "Certificate5",
+    "Certificate6",
+    "Certificate7",
+    "Certificate8",
+    "Certificate9",
+    "Legal2",
+    "Legal6",
+    "Resume1",
+    "Resume2",
+    "Other2",
+    "Other6",
+    "Invoice2c",
+    "Report10c"
+  ],
+  "tfidf": {
+    "metrics": {
+      "Certificate": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 5.0
+      },
+      "Invoice": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1.0
+      },
+      "Legal Document": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 2.0
+      },
+      "Other": {
+        "precision": 0.2857142857142857,
+        "recall": 1.0,
+        "f1-score": 0.4444444444444444,
+        "support": 2.0
+      },
+      "Report": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "Research Paper": {
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1-score": 0.8571428571428571,
+        "support": 3.0
+      },
+      "Resume": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 2.0
+      },
+      "accuracy": 0.625,
+      "macro avg": {
+        "precision": 0.576530612244898,
+        "recall": 0.7142857142857143,
+        "f1-score": 0.6145124716553289,
+        "support": 16.0
+      },
+      "weighted avg": {
+        "precision": 0.4888392857142857,
+        "recall": 0.625,
+        "f1-score": 0.5287698412698413,
+        "support": 16.0
+      }
+    },
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ]
+    ]
+  },
+  "frozen_e5": {
+    "metrics": {
+      "Certificate": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 5.0
+      },
+      "Invoice": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1.0
+      },
+      "Legal Document": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 2.0
+      },
+      "Other": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 2.0
+      },
+      "Report": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1.0
+      },
+      "Research Paper": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 3.0
+      },
+      "Resume": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 2.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 16.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 16.0
+      }
+    },
+    "confusion": [
+      [
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ]
+    ]
+  }
+}
