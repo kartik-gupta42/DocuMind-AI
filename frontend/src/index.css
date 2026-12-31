@@ -1,0 +1,35 @@
+@import "@fontsource-variable/inter";
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: "Inter Variable", "Segoe UI", sans-serif;
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+}
+
+:root {
+  --canvas: #F7F0E6;
+  --surface: #fff;
+  --ink: #292421;
+  --muted: #71645B;
+  --line: #EBDFD3;
+  --accent: #B84A2B;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --canvas: #1F1B18;
+  --surface: #292421;
+  --ink: #F7F0E6;
+  --muted: #CCBDB0;
+  --line: #554237;
+  --accent: #FFAF79;
+}
+
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; opacity: .6; }
+.lucide { width: 18px; height: 18px; flex-shrink: 0; }
