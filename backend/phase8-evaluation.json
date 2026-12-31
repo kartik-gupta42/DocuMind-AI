@@ -1,0 +1,248 @@
+{
+  "version": "tfidf-lr-v1-61026c1bb4b86a21",
+  "seed": 42,
+  "train": 37,
+  "test": 14,
+  "counts": {
+    "Research Paper": 10,
+    "Certificate": 8,
+    "Legal Document": 8,
+    "Resume": 7,
+    "Other": 8,
+    "Invoice": 4,
+    "Report": 6
+  },
+  "metrics": {
+    "Research Paper": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "Invoice": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "Certificate": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "Legal Document": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "Resume": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "Report": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "Other": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 14.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 14.0
+    }
+  },
+  "labels": [
+    "Research Paper",
+    "Invoice",
+    "Certificate",
+    "Legal Document",
+    "Resume",
+    "Report",
+    "Other"
+  ],
+  "confusion_matrix": [
+    [
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+    ]
+  ],
+  "threshold": 0.45,
+  "review": 1,
+  "held_out": [
+    {
+      "id": "Research9",
+      "actual": "Research Paper",
+      "prediction": "Research Paper",
+      "confidence": 0.537302151371296,
+      "decision": "Research Paper"
+    },
+    {
+      "id": "Research2",
+      "actual": "Research Paper",
+      "prediction": "Research Paper",
+      "confidence": 0.6142830483421676,
+      "decision": "Research Paper"
+    },
+    {
+      "id": "Research6",
+      "actual": "Research Paper",
+      "prediction": "Research Paper",
+      "confidence": 0.5169643968066389,
+      "decision": "Research Paper"
+    },
+    {
+      "id": "Invoice2c",
+      "actual": "Invoice",
+      "prediction": "Invoice",
+      "confidence": 0.33940612882018195,
+      "decision": "Needs Review"
+    },
+    {
+      "id": "Certificate1",
+      "actual": "Certificate",
+      "prediction": "Certificate",
+      "confidence": 0.638621114548887,
+      "decision": "Certificate"
+    },
+    {
+      "id": "Certificate7",
+      "actual": "Certificate",
+      "prediction": "Certificate",
+      "confidence": 0.7895341345445964,
+      "decision": "Certificate"
+    },
+    {
+      "id": "Legal2",
+      "actual": "Legal Document",
+      "prediction": "Legal Document",
+      "confidence": 0.7764693141835475,
+      "decision": "Legal Document"
+    },
+    {
+      "id": "Legal6",
+      "actual": "Legal Document",
+      "prediction": "Legal Document",
+      "confidence": 0.7735166935692214,
+      "decision": "Legal Document"
+    },
+    {
+      "id": "Resume1",
+      "actual": "Resume",
+      "prediction": "Resume",
+      "confidence": 0.4909854671041559,
+      "decision": "Resume"
+    },
+    {
+      "id": "Resume2",
+      "actual": "Resume",
+      "prediction": "Resume",
+      "confidence": 0.4696158071299657,
+      "decision": "Resume"
+    },
+    {
+      "id": "Report0c",
+      "actual": "Report",
+      "prediction": "Report",
+      "confidence": 0.8050615443915609,
+      "decision": "Report"
+    },
+    {
+      "id": "Report2c",
+      "actual": "Report",
+      "prediction": "Report",
+      "confidence": 0.8049538912162362,
+      "decision": "Report"
+    },
+    {
+      "id": "Other2",
+      "actual": "Other",
+      "prediction": "Other",
+      "confidence": 0.7387809767795833,
+      "decision": "Other"
+    },
+    {
+      "id": "Other6",
+      "actual": "Other",
+      "prediction": "Other",
+      "confidence": 0.6599596317126795,
+      "decision": "Other"
+    }
+  ]
+}
