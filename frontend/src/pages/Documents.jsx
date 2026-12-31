@@ -542,7 +542,7 @@ export function Details() {
         />
       )}
       {status === 'ready' && <EmbeddingStatus key={'index-' + id} id={id} />}
-      <Privacy key={id} id={id} ready={status === 'ready'} />
+      <Privacy key={'privacy-' + id} id={id} ready={status === 'ready'} />
       <ExtractedText state={extraction} number={n} />
       <section className="panel flow">
         <h2>File information</h2>
