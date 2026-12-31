@@ -1,0 +1,87 @@
+.netgrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.85fr) minmax(280px, 1fr);
+  gap: 18px;
+}
+.netgrid > * {
+  min-width: 0;
+}
+.netfilters,
+.netfiles,
+.netbuttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+.netfilters input {
+  flex: 1 1 210px;
+  min-width: 0;
+}
+.netfilters select,
+.netdetails select {
+  max-width: 100%;
+  width: auto;
+}
+.netdetails select {
+  width: 100%;
+}
+.network {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  background: radial-gradient(var(--line) 1px, transparent 1px) 0 0/18px 18px
+    var(--canvas);
+}
+.netmap {
+  height: clamp(340px, 55vh, 620px);
+}
+.netbuttons {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  gap: 4px;
+}
+.netbuttons button {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+}
+.netdetails {
+  max-height: 75vh;
+  overflow: auto;
+}
+.netdetails,
+.netfiles,
+.netgrid .textlink {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+.netdetails article {
+  padding: 16px 0;
+  border-top: 1px solid var(--line);
+}
+.netdetails blockquote {
+  white-space: pre-wrap;
+  border-left: 3px solid var(--accent);
+  padding-left: 12px;
+  margin: 12px 0;
+  color: var(--muted);
+}
+.netgrid small {
+  color: var(--muted);
+}
+@media (max-width: 980px) {
+  .netgrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .netdetails {
+    max-height: none;
+  }
+}
