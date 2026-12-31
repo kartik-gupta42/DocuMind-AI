@@ -1,0 +1,57 @@
+{
+  "short": {
+    "overview_sentences": 3,
+    "coverage_hits": 3,
+    "label_count": 6,
+    "exact_duplicate_count": 0,
+    "matched_citations": 3,
+    "seconds": 0.0755
+  },
+  "detailed": {
+    "overview_sentences": 7,
+    "coverage_hits": 6,
+    "label_count": 6,
+    "exact_duplicate_count": 0,
+    "matched_citations": 7,
+    "seconds": 0.033
+  },
+  "executive": {
+    "overview_sentences": 5,
+    "coverage_hits": 5,
+    "label_count": 6,
+    "exact_duplicate_count": 0,
+    "matched_citations": 5,
+    "seconds": 0.033
+  },
+  "points": {
+    "overview_sentences": 7,
+    "coverage_hits": 6,
+    "label_count": 6,
+    "exact_duplicate_count": 0,
+    "matched_citations": 7,
+    "seconds": 0.0314
+  },
+  "pages": {
+    "overview_sentences": 6,
+    "coverage_hits": 5,
+    "label_count": 6,
+    "exact_duplicate_count": 0,
+    "matched_citations": 6,
+    "seconds": 0.0276
+  },
+  "sections": {
+    "overview_sentences": 6,
+    "coverage_hits": 5,
+    "label_count": 6,
+    "exact_duplicate_count": 0,
+    "matched_citations": 6,
+    "seconds": 0.032
+  },
+  "comparison": {
+    "correct_pairs": 6,
+    "pairs": 6,
+    "true_positive": 1,
+    "false_positive": 0,
+    "seconds": 0.036
+  }
+}
