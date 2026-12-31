@@ -1,0 +1,791 @@
+{
+  "keyword": {
+    "cases": [
+      {
+        "language": "English",
+        "expected": 0,
+        "ranked": [
+          0
+        ],
+        "ms": 20.05779999308288,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "Cross",
+        "expected": 0,
+        "ranked": [],
+        "ms": 14.697799924761057,
+        "precision": 0.0,
+        "recall": 0.0,
+        "rr": 0,
+        "ndcg": 0.0
+      },
+      {
+        "language": "English",
+        "expected": 1,
+        "ranked": [
+          1
+        ],
+        "ms": 10.297799948602915,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "Cross",
+        "expected": 1,
+        "ranked": [],
+        "ms": 10.30030008405447,
+        "precision": 0.0,
+        "recall": 0.0,
+        "rr": 0,
+        "ndcg": 0.0
+      },
+      {
+        "language": "English",
+        "expected": 2,
+        "ranked": [
+          2
+        ],
+        "ms": 11.115500004962087,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "Cross",
+        "expected": 2,
+        "ranked": [],
+        "ms": 8.542799856513739,
+        "precision": 0.0,
+        "recall": 0.0,
+        "rr": 0,
+        "ndcg": 0.0
+      },
+      {
+        "language": "Hindi",
+        "expected": 3,
+        "ranked": [
+          3
+        ],
+        "ms": 10.127299930900335,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "Cross",
+        "expected": 3,
+        "ranked": [],
+        "ms": 9.768200106918812,
+        "precision": 0.0,
+        "recall": 0.0,
+        "rr": 0,
+        "ndcg": 0.0
+      },
+      {
+        "language": "Hindi",
+        "expected": 4,
+        "ranked": [
+          4
+        ],
+        "ms": 9.739200118929148,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "Cross",
+        "expected": 4,
+        "ranked": [],
+        "ms": 8.691499941051006,
+        "precision": 0.0,
+        "recall": 0.0,
+        "rr": 0,
+        "ndcg": 0.0
+      },
+      {
+        "language": "Hindi",
+        "expected": 5,
+        "ranked": [
+          5
+        ],
+        "ms": 10.331700090318918,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "Cross",
+        "expected": 5,
+        "ranked": [],
+        "ms": 8.260899921879172,
+        "precision": 0.0,
+        "recall": 0.0,
+        "rr": 0,
+        "ndcg": 0.0
+      }
+    ],
+    "averages": {
+      "English": {
+        "precision": 0.3333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "ms": 13.8237
+      },
+      "Hindi": {
+        "precision": 0.3333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "ms": 10.0661
+      },
+      "Cross": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "rr": 0,
+        "ndcg": 0.0,
+        "ms": 10.0436
+      }
+    }
+  },
+  "semantic": {
+    "cases": [
+      {
+        "language": "English",
+        "expected": 0,
+        "ranked": [
+          0,
+          4
+        ],
+        "ms": 33.209600020200014,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "Cross",
+        "expected": 0,
+        "ranked": [
+          0,
+          4,
+          2,
+          3,
+          5,
+          1
+        ],
+        "ms": 30.846599955111742,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "English",
+        "expected": 1,
+        "ranked": [
+          1,
+          3
+        ],
+        "ms": 25.150900008156896,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "Cross",
+        "expected": 1,
+        "ranked": [
+          1,
+          3,
+          5,
+          2,
+          4,
+          0
+        ],
+        "ms": 23.721500067040324,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "English",
+        "expected": 2,
+        "ranked": [
+          2,
+          0,
+          4,
+          3
+        ],
+        "ms": 26.179000036790967,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "Cross",
+        "expected": 2,
+        "ranked": [
+          2,
+          4,
+          0,
+          3,
+          5
+        ],
+        "ms": 22.771800169721246,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "Hindi",
+        "expected": 3,
+        "ranked": [
+          3,
+          1
+        ],
+        "ms": 22.972999839112163,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "Cross",
+        "expected": 3,
+        "ranked": [
+          3,
+          1,
+          5
+        ],
+        "ms": 23.720400175079703,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "Hindi",
+        "expected": 4,
+        "ranked": [
+          4,
+          2,
+          5,
+          3
+        ],
+        "ms": 22.248499793931842,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "Cross",
+        "expected": 4,
+        "ranked": [
+          4,
+          2,
+          3,
+          0,
+          1,
+          5
+        ],
+        "ms": 23.619799874722958,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "Hindi",
+        "expected": 5,
+        "ranked": [
+          5,
+          3,
+          0,
+          1,
+          4,
+          2
+        ],
+        "ms": 23.325900081545115,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "Cross",
+        "expected": 5,
+        "ranked": [
+          5,
+          3,
+          1,
+          0,
+          2
+        ],
+        "ms": 29.881499940529466,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      }
+    ],
+    "averages": {
+      "English": {
+        "precision": 0.3333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "ms": 28.1798
+      },
+      "Hindi": {
+        "precision": 0.3333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "ms": 22.8491
+      },
+      "Cross": {
+        "precision": 0.3333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "ms": 25.7603
+      }
+    }
+  },
+  "hybrid": {
+    "cases": [
+      {
+        "language": "English",
+        "expected": 0,
+        "ranked": [
+          0,
+          4
+        ],
+        "ms": 26.9594001583755,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "Cross",
+        "expected": 0,
+        "ranked": [
+          0,
+          4,
+          2,
+          3,
+          5,
+          1
+        ],
+        "ms": 23.8342999946326,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "English",
+        "expected": 1,
+        "ranked": [
+          1,
+          3
+        ],
+        "ms": 24.651700165122747,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "Cross",
+        "expected": 1,
+        "ranked": [
+          1,
+          3,
+          5,
+          2,
+          4,
+          0
+        ],
+        "ms": 25.105400010943413,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "English",
+        "expected": 2,
+        "ranked": [
+          2,
+          0,
+          4,
+          3
+        ],
+        "ms": 25.354300159960985,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "Cross",
+        "expected": 2,
+        "ranked": [
+          2,
+          4,
+          0,
+          3,
+          5
+        ],
+        "ms": 23.575299885123968,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "Hindi",
+        "expected": 3,
+        "ranked": [
+          3,
+          1
+        ],
+        "ms": 25.10580001398921,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "Cross",
+        "expected": 3,
+        "ranked": [
+          3,
+          1,
+          5
+        ],
+        "ms": 24.81379988603294,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "Hindi",
+        "expected": 4,
+        "ranked": [
+          4,
+          2,
+          5,
+          3
+        ],
+        "ms": 25.07070009596646,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "Cross",
+        "expected": 4,
+        "ranked": [
+          4,
+          2,
+          3,
+          0,
+          1,
+          5
+        ],
+        "ms": 23.800599854439497,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "Hindi",
+        "expected": 5,
+        "ranked": [
+          5,
+          3,
+          0,
+          1,
+          4,
+          2
+        ],
+        "ms": 23.295100079849362,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "Cross",
+        "expected": 5,
+        "ranked": [
+          5,
+          3,
+          1,
+          0,
+          2
+        ],
+        "ms": 22.38819980993867,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      }
+    ],
+    "averages": {
+      "English": {
+        "precision": 0.3333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "ms": 25.6551
+      },
+      "Hindi": {
+        "precision": 0.3333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "ms": 24.4905
+      },
+      "Cross": {
+        "precision": 0.3333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "ms": 23.9196
+      }
+    }
+  },
+  "reranked": {
+    "cases": [
+      {
+        "language": "English",
+        "expected": 0,
+        "ranked": [
+          0,
+          4
+        ],
+        "ms": 2691.017200006172,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "Cross",
+        "expected": 0,
+        "ranked": [
+          0,
+          2,
+          5,
+          1,
+          4,
+          3
+        ],
+        "ms": 75.0504001043737,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "English",
+        "expected": 1,
+        "ranked": [
+          1,
+          3
+        ],
+        "ms": 49.794299993664026,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "Cross",
+        "expected": 1,
+        "ranked": [
+          1,
+          4,
+          5,
+          0,
+          2,
+          3
+        ],
+        "ms": 79.80039995163679,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "English",
+        "expected": 2,
+        "ranked": [
+          2,
+          4,
+          3,
+          0
+        ],
+        "ms": 55.04679982550442,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "Cross",
+        "expected": 2,
+        "ranked": [
+          2,
+          5,
+          4,
+          3,
+          0
+        ],
+        "ms": 59.90749993361533,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "Hindi",
+        "expected": 3,
+        "ranked": [
+          3,
+          1
+        ],
+        "ms": 44.506199890747666,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "Cross",
+        "expected": 3,
+        "ranked": [
+          3,
+          5,
+          1
+        ],
+        "ms": 52.12379992008209,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "Hindi",
+        "expected": 4,
+        "ranked": [
+          4,
+          2,
+          5,
+          3
+        ],
+        "ms": 52.91219986975193,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "Cross",
+        "expected": 4,
+        "ranked": [
+          4,
+          3,
+          5,
+          2,
+          1,
+          0
+        ],
+        "ms": 69.18850005604327,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "Hindi",
+        "expected": 5,
+        "ranked": [
+          5,
+          1,
+          3,
+          4,
+          2,
+          0
+        ],
+        "ms": 73.21800012141466,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "language": "Cross",
+        "expected": 5,
+        "ranked": [
+          5,
+          3,
+          1,
+          2,
+          0
+        ],
+        "ms": 64.4034999422729,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      }
+    ],
+    "averages": {
+      "English": {
+        "precision": 0.3333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "ms": 931.9528
+      },
+      "Hindi": {
+        "precision": 0.3333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "ms": 56.8788
+      },
+      "Cross": {
+        "precision": 0.3333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "ms": 66.7457
+      }
+    }
+  }
+}

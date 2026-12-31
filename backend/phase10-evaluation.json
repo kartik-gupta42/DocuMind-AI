@@ -1,0 +1,803 @@
+{
+  "k": 3,
+  "chunk_depth": 20,
+  "query_count": 12,
+  "modes": {
+    "semantic": {
+      "mean": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 0.9583333333333334,
+        "ndcg": 0.9692441461309548
+      },
+      "queries": [
+        {
+          "query": "Withholding certificate for pension or annuity payments",
+          "expected": [
+            "Certificate1"
+          ],
+          "ranked": [
+            "Certificate1",
+            "Certificate7",
+            "Invoice2c",
+            "Other2"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "query": "A technical correction to the ALS disability insurance law",
+          "expected": [
+            "Legal2"
+          ],
+          "ranked": [
+            "Legal2",
+            "Certificate1",
+            "Other2",
+            "Certificate7",
+            "Research9",
+            "Invoice2c"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "query": "Which form records the vendor invoice number?",
+          "expected": [
+            "Invoice2c"
+          ],
+          "ranked": [
+            "Invoice2c",
+            "Other2",
+            "Certificate7",
+            "Certificate1"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "query": "Medical and dental expenses tax deduction",
+          "expected": [
+            "Other2"
+          ],
+          "ranked": [
+            "Other2",
+            "Certificate1",
+            "Invoice2c"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "query": "Student performance prediction using ant colony algorithms",
+          "expected": [
+            "Research9"
+          ],
+          "ranked": [
+            "Research9",
+            "Certificate1",
+            "Invoice2c",
+            "Other2",
+            "Certificate7"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "query": "Foreign person's income connected to a US business",
+          "expected": [
+            "Certificate7"
+          ],
+          "ranked": [
+            "Certificate7",
+            "Certificate1",
+            "Other2",
+            "Invoice2c"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "query": "पेंशन पर कर की कटौती",
+          "expected": [
+            "Certificate1"
+          ],
+          "ranked": [
+            "Certificate1",
+            "Other2",
+            "Certificate7"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "query": "विकलांगता बीमा कानून में संशोधन",
+          "expected": [
+            "Legal2"
+          ],
+          "ranked": [
+            "Legal2",
+            "Certificate1",
+            "Other2",
+            "Certificate7",
+            "Research9",
+            "Invoice2c"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "query": "विक्रेता की वस्तुओं और सेवाओं का बिल",
+          "expected": [
+            "Invoice2c"
+          ],
+          "ranked": [
+            "Other2",
+            "Invoice2c",
+            "Certificate7",
+            "Certificate1",
+            "Legal2",
+            "Research9"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        {
+          "query": "चिकित्सा और दंत चिकित्सा खर्च",
+          "expected": [
+            "Other2"
+          ],
+          "ranked": [
+            "Other2",
+            "Invoice2c",
+            "Certificate1",
+            "Research9",
+            "Legal2"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "query": "छात्रों के प्रदर्शन की भविष्यवाणी",
+          "expected": [
+            "Research9"
+          ],
+          "ranked": [
+            "Research9",
+            "Other2",
+            "Invoice2c",
+            "Certificate7",
+            "Certificate1",
+            "Legal2"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "query": "अमेरिकी व्यापार से जुड़ी विदेशी व्यक्ति की आय",
+          "expected": [
+            "Certificate7"
+          ],
+          "ranked": [
+            "Certificate7",
+            "Certificate1",
+            "Other2"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        }
+      ]
+    },
+    "keyword": {
+      "mean": {
+        "precision": 0.16666666666666666,
+        "recall": 0.5,
+        "rr": 0.5,
+        "ndcg": 0.5
+      },
+      "queries": [
+        {
+          "query": "Withholding certificate for pension or annuity payments",
+          "expected": [
+            "Certificate1"
+          ],
+          "ranked": [
+            "Certificate1",
+            "Certificate7",
+            "Other2"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "query": "A technical correction to the ALS disability insurance law",
+          "expected": [
+            "Legal2"
+          ],
+          "ranked": [
+            "Legal2",
+            "Other2",
+            "Certificate1"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "query": "Which form records the vendor invoice number?",
+          "expected": [
+            "Invoice2c"
+          ],
+          "ranked": [
+            "Invoice2c",
+            "Research9",
+            "Certificate1",
+            "Certificate7",
+            "Other2"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "query": "Medical and dental expenses tax deduction",
+          "expected": [
+            "Other2"
+          ],
+          "ranked": [
+            "Other2",
+            "Certificate1",
+            "Certificate7"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "query": "Student performance prediction using ant colony algorithms",
+          "expected": [
+            "Research9"
+          ],
+          "ranked": [
+            "Research9",
+            "Certificate1",
+            "Other2"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "query": "Foreign person's income connected to a US business",
+          "expected": [
+            "Certificate7"
+          ],
+          "ranked": [
+            "Certificate7",
+            "Other2",
+            "Invoice2c",
+            "Certificate1",
+            "Research9",
+            "Legal2"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "query": "पेंशन पर कर की कटौती",
+          "expected": [
+            "Certificate1"
+          ],
+          "ranked": [],
+          "precision": 0.0,
+          "recall": 0.0,
+          "rr": 0,
+          "ndcg": 0.0
+        },
+        {
+          "query": "विकलांगता बीमा कानून में संशोधन",
+          "expected": [
+            "Legal2"
+          ],
+          "ranked": [],
+          "precision": 0.0,
+          "recall": 0.0,
+          "rr": 0,
+          "ndcg": 0.0
+        },
+        {
+          "query": "विक्रेता की वस्तुओं और सेवाओं का बिल",
+          "expected": [
+            "Invoice2c"
+          ],
+          "ranked": [],
+          "precision": 0.0,
+          "recall": 0.0,
+          "rr": 0,
+          "ndcg": 0.0
+        },
+        {
+          "query": "चिकित्सा और दंत चिकित्सा खर्च",
+          "expected": [
+            "Other2"
+          ],
+          "ranked": [],
+          "precision": 0.0,
+          "recall": 0.0,
+          "rr": 0,
+          "ndcg": 0.0
+        },
+        {
+          "query": "छात्रों के प्रदर्शन की भविष्यवाणी",
+          "expected": [
+            "Research9"
+          ],
+          "ranked": [],
+          "precision": 0.0,
+          "recall": 0.0,
+          "rr": 0,
+          "ndcg": 0.0
+        },
+        {
+          "query": "अमेरिकी व्यापार से जुड़ी विदेशी व्यक्ति की आय",
+          "expected": [
+            "Certificate7"
+          ],
+          "ranked": [],
+          "precision": 0.0,
+          "recall": 0.0,
+          "rr": 0,
+          "ndcg": 0.0
+        }
+      ]
+    },
+    "hybrid": {
+      "mean": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 0.9583333333333334,
+        "ndcg": 0.9692441461309548
+      },
+      "queries": [
+        {
+          "query": "Withholding certificate for pension or annuity payments",
+          "expected": [
+            "Certificate1"
+          ],
+          "ranked": [
+            "Certificate1",
+            "Certificate7",
+            "Other2"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "query": "A technical correction to the ALS disability insurance law",
+          "expected": [
+            "Legal2"
+          ],
+          "ranked": [
+            "Legal2",
+            "Other2",
+            "Certificate1",
+            "Certificate7",
+            "Research9",
+            "Invoice2c"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "query": "Which form records the vendor invoice number?",
+          "expected": [
+            "Invoice2c"
+          ],
+          "ranked": [
+            "Invoice2c",
+            "Certificate1",
+            "Certificate7",
+            "Other2",
+            "Research9"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "query": "Medical and dental expenses tax deduction",
+          "expected": [
+            "Other2"
+          ],
+          "ranked": [
+            "Other2",
+            "Certificate1",
+            "Certificate7"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "query": "Student performance prediction using ant colony algorithms",
+          "expected": [
+            "Research9"
+          ],
+          "ranked": [
+            "Research9",
+            "Certificate1",
+            "Other2",
+            "Invoice2c"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "query": "Foreign person's income connected to a US business",
+          "expected": [
+            "Certificate7"
+          ],
+          "ranked": [
+            "Certificate7",
+            "Certificate1",
+            "Invoice2c",
+            "Other2"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "query": "पेंशन पर कर की कटौती",
+          "expected": [
+            "Certificate1"
+          ],
+          "ranked": [
+            "Certificate1",
+            "Other2",
+            "Certificate7"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "query": "विकलांगता बीमा कानून में संशोधन",
+          "expected": [
+            "Legal2"
+          ],
+          "ranked": [
+            "Legal2",
+            "Certificate1",
+            "Other2",
+            "Certificate7",
+            "Research9",
+            "Invoice2c"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "query": "विक्रेता की वस्तुओं और सेवाओं का बिल",
+          "expected": [
+            "Invoice2c"
+          ],
+          "ranked": [
+            "Other2",
+            "Invoice2c",
+            "Certificate7",
+            "Certificate1",
+            "Legal2",
+            "Research9"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        {
+          "query": "चिकित्सा और दंत चिकित्सा खर्च",
+          "expected": [
+            "Other2"
+          ],
+          "ranked": [
+            "Other2",
+            "Invoice2c",
+            "Certificate1",
+            "Research9",
+            "Legal2"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "query": "छात्रों के प्रदर्शन की भविष्यवाणी",
+          "expected": [
+            "Research9"
+          ],
+          "ranked": [
+            "Research9",
+            "Other2",
+            "Invoice2c",
+            "Certificate7",
+            "Certificate1",
+            "Legal2"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "query": "अमेरिकी व्यापार से जुड़ी विदेशी व्यक्ति की आय",
+          "expected": [
+            "Certificate7"
+          ],
+          "ranked": [
+            "Certificate7",
+            "Certificate1",
+            "Other2"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        }
+      ]
+    },
+    "hybrid_reranked": {
+      "mean": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      "queries": [
+        {
+          "query": "Withholding certificate for pension or annuity payments",
+          "expected": [
+            "Certificate1"
+          ],
+          "ranked": [
+            "Certificate1",
+            "Certificate7",
+            "Other2"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "query": "A technical correction to the ALS disability insurance law",
+          "expected": [
+            "Legal2"
+          ],
+          "ranked": [
+            "Legal2",
+            "Certificate1",
+            "Other2",
+            "Certificate7",
+            "Research9",
+            "Invoice2c"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "query": "Which form records the vendor invoice number?",
+          "expected": [
+            "Invoice2c"
+          ],
+          "ranked": [
+            "Invoice2c",
+            "Certificate7",
+            "Other2",
+            "Certificate1",
+            "Research9"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "query": "Medical and dental expenses tax deduction",
+          "expected": [
+            "Other2"
+          ],
+          "ranked": [
+            "Other2",
+            "Certificate1",
+            "Certificate7"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "query": "Student performance prediction using ant colony algorithms",
+          "expected": [
+            "Research9"
+          ],
+          "ranked": [
+            "Research9",
+            "Certificate1",
+            "Other2",
+            "Invoice2c"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "query": "Foreign person's income connected to a US business",
+          "expected": [
+            "Certificate7"
+          ],
+          "ranked": [
+            "Certificate7",
+            "Certificate1",
+            "Invoice2c",
+            "Other2"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "query": "पेंशन पर कर की कटौती",
+          "expected": [
+            "Certificate1"
+          ],
+          "ranked": [
+            "Certificate1",
+            "Other2",
+            "Certificate7"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "query": "विकलांगता बीमा कानून में संशोधन",
+          "expected": [
+            "Legal2"
+          ],
+          "ranked": [
+            "Legal2",
+            "Certificate1",
+            "Other2",
+            "Certificate7",
+            "Research9",
+            "Invoice2c"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "query": "विक्रेता की वस्तुओं और सेवाओं का बिल",
+          "expected": [
+            "Invoice2c"
+          ],
+          "ranked": [
+            "Invoice2c",
+            "Certificate7",
+            "Certificate1",
+            "Other2",
+            "Legal2",
+            "Research9"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "query": "चिकित्सा और दंत चिकित्सा खर्च",
+          "expected": [
+            "Other2"
+          ],
+          "ranked": [
+            "Other2",
+            "Invoice2c",
+            "Certificate1",
+            "Research9",
+            "Legal2"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "query": "छात्रों के प्रदर्शन की भविष्यवाणी",
+          "expected": [
+            "Research9"
+          ],
+          "ranked": [
+            "Research9",
+            "Certificate7",
+            "Other2",
+            "Invoice2c",
+            "Certificate1",
+            "Legal2"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "query": "अमेरिकी व्यापार से जुड़ी विदेशी व्यक्ति की आय",
+          "expected": [
+            "Certificate7"
+          ],
+          "ranked": [
+            "Certificate7",
+            "Certificate1",
+            "Other2"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0
+        }
+      ]
+    }
+  }
+}

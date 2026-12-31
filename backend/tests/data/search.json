@@ -1,0 +1,84 @@
+{
+  "documents": [
+    "Certificate1",
+    "Legal2",
+    "Invoice2c",
+    "Other2",
+    "Research9",
+    "Certificate7"
+  ],
+  "queries": [
+    [
+      "Withholding certificate for pension or annuity payments",
+      [
+        "Certificate1"
+      ]
+    ],
+    [
+      "A technical correction to the ALS disability insurance law",
+      [
+        "Legal2"
+      ]
+    ],
+    [
+      "Which form records the vendor invoice number?",
+      [
+        "Invoice2c"
+      ]
+    ],
+    [
+      "Medical and dental expenses tax deduction",
+      [
+        "Other2"
+      ]
+    ],
+    [
+      "Student performance prediction using ant colony algorithms",
+      [
+        "Research9"
+      ]
+    ],
+    [
+      "Foreign person's income connected to a US business",
+      [
+        "Certificate7"
+      ]
+    ],
+    [
+      "पेंशन पर कर की कटौती",
+      [
+        "Certificate1"
+      ]
+    ],
+    [
+      "विकलांगता बीमा कानून में संशोधन",
+      [
+        "Legal2"
+      ]
+    ],
+    [
+      "विक्रेता की वस्तुओं और सेवाओं का बिल",
+      [
+        "Invoice2c"
+      ]
+    ],
+    [
+      "चिकित्सा और दंत चिकित्सा खर्च",
+      [
+        "Other2"
+      ]
+    ],
+    [
+      "छात्रों के प्रदर्शन की भविष्यवाणी",
+      [
+        "Research9"
+      ]
+    ],
+    [
+      "अमेरिकी व्यापार से जुड़ी विदेशी व्यक्ति की आय",
+      [
+        "Certificate7"
+      ]
+    ]
+  ]
+}
