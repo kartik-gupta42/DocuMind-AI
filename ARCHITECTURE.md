@@ -1,0 +1,28 @@
+# DocuMind AI local architecture
+
+The React JavaScript application uses Vite, React Router, Tailwind, shared CSS, Axios, Lucide, Recharts and Cytoscape. Open the app at 127.0.0.1:5173. Relative /api calls go through Vite to the FastAPI server at 127.0.0.1:8000. The model runs independently at 127.0.0.1:18411. No public server, cloud storage, Redis or hosted model is required.
+
+## Request boundaries
+
+The API middleware checks host, origin, request size, content type, CSRF header and request budgets. Authenticated routes use a signed HttpOnly session cookie backed by a revocable PostgreSQL row. The account UUID comes from that session. All private document reads, search, graph and chat use the authenticated owner. The administrator UUID is operator configuration and grants account listing and activation controls only. Suspensions revoke all existing sessions. A person who controls the local database and application secrets is a trusted operator.
+
+SQLAlchemy binds query values and uses a transaction per operation. Revision 0010 defines 15 application tables plus the Alembic version table. The restricted API role reads and appends audit records. The separate migrator owns the schema. The database health route checks the revision, graph and session grants, 384-dimensional column and vector execution.
+
+## From input to answer
+
+1. Each multipart upload is limited, validated in a subprocess, hashed, deduplicated by owner and stored under a random key outside the public root. The account lock serializes quota checks. Failed transactions roll back staged files. Version uploads are new documents whose JSONB metadata points to the original group UUID. Deleting an earlier revision leaves later copies intact. Every version independently consumes quota and can appear in search.
+2. PostgreSQL processing jobs drive extraction, analysis and embedding workers in the API process. Advisory locks coordinate consumers. Extraction runs in a short-lived Python child with an environment allowlist, private temporary output, page and text limits, bounded rendering and a timeout. This separates crashes but provides no OS-level isolation against compromised native parsers. Keep local dependencies updated and use a low-privilege OS account.
+3. Digital PDF pages use PyMuPDF. Ruled tables are collected as bounded metadata. Word paragraphs and tables preserve body order. OpenCV preprocesses scan images. PaddleOCR scores orientations and compares the English and Devanagari candidates when both recognizers are available. The system uses Unicode script counts for an approximate text language label.
+4. TF-IDF and logistic regression predict a document class. spaCy and rules extract entities. Keyword and typed graph services retain original spans, offsets and page IDs. Explicit Event fields become event nodes. Failed graph indexing can be retried with the local rebuild command in PHASE13.md. Redaction builds a separate JSON text export, excludes metadata and original entities and merges overlapping detections.
+5. Page-bounded chunks retain positions, headings and offsets. The pinned multilingual E5-small encoder creates normalized 384-element vectors. PostgreSQL supplies BM25 and cosine candidates scoped by owner, document and optional page before fusion. RRF combines candidate rankings. The optional multilingual mMARCO cross-encoder reorders the pool. BM25 remains available if the semantic encoder fails.
+6. The assistant uses validated graph facts or retrieved chunks and a configurable provider. The local launcher selects Qwen2.5-1.5B-Instruct. Stored chat citations are checked again against current owned chunk, document and page identifiers when loaded. Missing or reindexed sources suppress the prior answer on read. The original saved message remains in PostgreSQL until the conversation is cleared. Unsupported or invalid evidence must prompt review or abstention.
+7. Reports use page-based evidence, optional provider synthesis, cached results, comparisons and PDF export. Collection mode produces a cited summary for each selected document. Comparison warns about context, dates and units. Report status and document processing status have independent failure and retry paths.
+8. Analytics aggregates document categories, sizes, extraction states, processing job counts and mean durations. Audit events record successful upload, revision, deletion, request, response and administration actions. Search totals count successful search API requests, including automatic refresh attempts. Chat counts persisted responses, including regenerations and insufficient-evidence replies. No question or passage is stored in audit events. Historical activity before this change cannot be reconstructed.
+
+## Search request lifecycle
+
+The React page calls POST /api/v1/search with independent source-page and rank-offset fields. The same owner and MIME conditions constrain the PostgreSQL BM25 corpus, vector selection, pending counts and source rehydration. A stable chunk ID breaks ranking ties. Hybrid mode merges by chunk ID and combines reciprocal ranks. The cross-encoder scores the configured leading window before final slicing. The client explains only observed ranking signals. Chat and focused summaries retain the default zero offset. Successful search requests, including pagination and refreshes, count as usage.
+
+## Local operations
+
+See [the runbook](LOCAL_RELEASE.md) for models, permission configuration, archive handling, and verification. See [the phase register](CHECKLIST.md) for the original gates. The active API contract is available in [OpenAPI](http://127.0.0.1:8000/api/docs).
