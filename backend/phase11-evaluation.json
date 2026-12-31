@@ -1,0 +1,160 @@
+{
+  "metrics": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "seconds": 2.422222222222222,
+    "passed": 1,
+    "model": "Qwen2.5-1.5B-Instruct"
+  },
+  "rows": [
+    {
+      "query": "When are scholarship applications open?",
+      "labels": [
+        "original.pdf:1"
+      ],
+      "retrieved": [
+        "original.pdf:1"
+      ],
+      "cited": [
+        "original.pdf:1"
+      ],
+      "answer": "scholarship applications are open in June [1]",
+      "error": null,
+      "passed": true,
+      "seconds": 2.22,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "query": "What is the vendor invoice total?",
+      "labels": [
+        "original.pdf:2"
+      ],
+      "retrieved": [
+        "original.pdf:2"
+      ],
+      "cited": [
+        "original.pdf:2"
+      ],
+      "answer": "The vendor invoice total is 742 dollars. [1]",
+      "error": null,
+      "passed": true,
+      "seconds": 2.54,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "query": "When is it due?",
+      "labels": [
+        "original.pdf:2"
+      ],
+      "retrieved": [
+        "original.pdf:2"
+      ],
+      "cited": [
+        "original.pdf:2"
+      ],
+      "answer": "Payment is due on May 8. [1]",
+      "error": null,
+      "passed": true,
+      "seconds": 1.96,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "query": "बिल की कुल राशि कितनी है?",
+      "labels": [
+        "original.pdf:2"
+      ],
+      "retrieved": [
+        "original.pdf:2"
+      ],
+      "cited": [
+        "original.pdf:2"
+      ],
+      "answer": "बिल की कुल राशि 742 डॉलर है। [1]",
+      "error": null,
+      "passed": true,
+      "seconds": 4.3,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "query": "Vendor invoice का total क्या है?",
+      "labels": [
+        "original.pdf:2"
+      ],
+      "retrieved": [
+        "original.pdf:2"
+      ],
+      "cited": [
+        "original.pdf:2"
+      ],
+      "answer": "बिल की कुल राशि 742 डॉलर है। [1]",
+      "error": null,
+      "passed": true,
+      "seconds": 3.21,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "query": "Compare the conflicting vendor invoice totals.",
+      "labels": [
+        "original.pdf:2",
+        "revision.pdf:1"
+      ],
+      "retrieved": [
+        "original.pdf:2",
+        "revision.pdf:1"
+      ],
+      "cited": [
+        "original.pdf:2",
+        "revision.pdf:1"
+      ],
+      "answer": "The vendor invoice total is 742 dollars. [1]\nThe vendor invoice total is 815 dollars. [2]",
+      "error": null,
+      "passed": true,
+      "seconds": 4.84,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "query": "Summarize the vendor invoice.",
+      "labels": [
+        "revision.pdf:1"
+      ],
+      "retrieved": [
+        "revision.pdf:1"
+      ],
+      "cited": [
+        "revision.pdf:1"
+      ],
+      "answer": "The vendor invoice total is 815 dollars. [1]",
+      "error": null,
+      "passed": true,
+      "seconds": 2.63,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "query": "What is the capital of Peru?",
+      "labels": [],
+      "retrieved": [],
+      "cited": [],
+      "answer": "There is insufficient evidence in the retrieved documents to answer this question.",
+      "error": null,
+      "passed": true,
+      "seconds": 0.04
+    },
+    {
+      "query": "What is the invoice total?",
+      "labels": [],
+      "retrieved": [],
+      "cited": [],
+      "answer": "There is insufficient evidence in the retrieved documents to answer this question.",
+      "error": null,
+      "passed": true,
+      "seconds": 0.06
+    }
+  ]
+}
